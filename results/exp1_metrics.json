@@ -1,0 +1,48 @@
+{
+  "standalone_capitals": [
+    4.67901111044048,
+    4.67901111044048,
+    2.7150647501400607,
+    2.7150647501400607,
+    2.7150647501400607
+  ],
+  "f1": 8.114568514134252,
+  "undiversified_capital": 17.50321647130114,
+  "diversification_ratio": 0.53639558035295,
+  "y0": [
+    0.576618596822543,
+    0.576618596822543,
+    0.3345913889827736,
+    0.3345913889827736,
+    0.3345913889827736
+  ],
+  "y0_inf_norm": 0.576618596822543,
+  "y0_l1_norm": 2.157011360593407,
+  "sampled_min_eigenvalue": 0.40061378634778866,
+  "sampled_min_marginal_rate": 0.04341073851614757,
+  "all_eigenvalues_positive": true,
+  "all_marginal_rates_positive": true,
+  "seed_sensitivity_min_eigenvalue": {
+    "min": 0.38874254408565734,
+    "median": 0.4134027374715833,
+    "max": 0.4315842428429875
+  },
+  "seed_sensitivity_min_marginal_rate": {
+    "min": 0.046446281929942296,
+    "median": 0.055491385295805884,
+    "max": 0.0698200666125335
+  },
+  "sanity_checks": {
+    "F_at_pure_portfolios": [
+      0.9999999999999998,
+      0.9999999999999998,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "F_at_x_minus_f1": 0.0,
+    "homogeneity_f": 1.1102230246251565e-14,
+    "homogeneity_F": 0.0
+  },
+  "sample_seed": 0
+}

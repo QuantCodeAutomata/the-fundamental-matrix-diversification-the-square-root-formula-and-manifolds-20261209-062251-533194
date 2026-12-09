@@ -1,0 +1,38 @@
+{
+  "cartan_norm_y0": {
+    "norm": 0.9289099063251133,
+    "frobenius": 1.4311100931379874,
+    "lower_bound": 0.35777752328449686,
+    "upper_bound": 1.4311100931379874,
+    "directional_norm": 0.9289099063455335
+  },
+  "consistency_y0": {
+    "symmetry_residual": 1.7012243758718348e-06,
+    "contraction_residual": 3.944740891541343e-06,
+    "tensor_scale": 0.7491987416649305,
+    "homogeneity_residual": 1.5978729450694118e-10
+  },
+  "sampled_max_cartan_norm": 1.2501131168290687,
+  "sampled_median_cartan_norm": 1.0889334083585656,
+  "sampled_bounds_hold": true,
+  "path_identity": {
+    "line_3": {
+      "lhs": -0.35111214383231787,
+      "rhs": -0.35108746014868675,
+      "rhs_from_start": -0.35111246706442023,
+      "R_kk_start": 1.0000250069157335,
+      "R_kk_y0": 0.6489125398513133
+    },
+    "line_4": {
+      "lhs": -0.3511121438269874,
+      "rhs": -0.35108746014868675,
+      "rhs_from_start": -0.35111246706442023,
+      "R_kk_start": 1.0000250069157335,
+      "R_kk_y0": 0.6489125398513133
+    }
+  },
+  "elliptical_validation": {
+    "max_abs_R_minus_P": 1.1582401704401946e-11,
+    "max_abs_C": 6.730731712719281e-10
+  }
+}
